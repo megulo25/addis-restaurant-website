@@ -42,7 +42,7 @@ progress { width: 100%; margin-top: 8px; }
         <p class="muted">Use your phone's screen recorder, then attach it here (up to 60 s).</p>`;let a=this.status.text?`<p class="${this.status.kind}" role="alert">${k(this.status.text)}</p>`:"",c=this.progress>=0?`<progress max="100" value="${this.progress}"></progress>`:"";return`<div class="panel ${e}" role="dialog" aria-label="Send Megulo a report">
       <button class="close" aria-label="Close">\xD7</button>
       <h2>Tell Megulo</h2>
-      <p class="muted">Only you can see this button.</p>
+      <p class="muted">Customers can't see this button.</p>
       <div class="types" role="group" aria-label="Kind">${r("bug","Problem")}${r("feature","Feature idea")}${r("change","Change")}</div>
       <textarea ${this.sending?"readonly":""} aria-label="What's going on?" placeholder="What happened, or what would you like changed?">${k(this.description)}</textarea>
       ${o}
