@@ -46,7 +46,7 @@ Done! The site should be available with the changes! It may take a while for the
 
 ## Report button (owner only)
 
-The site has a small round button, hidden from visitors, that lets the owner send Megulo a problem report, a feature idea or a change request, with an optional screen recording of up to 60 seconds that they can talk over and draw on. Recordings go privately to Megulo's reporter service and its own S3 bucket.
+The site has a small round button, hidden from visitors, that lets the owner send Megulo a problem report, a feature idea or a change request, with an optional screen recording of up to 60 seconds that they can talk over and draw on. Recordings go privately to Megulo's own reporter server.
 
 - **Turning it on:** the site has no accounts, so the owner turns it on in their own browser by opening the site once with `?reporter=` followed by the owner code Megulo gives them (for example `https://www.addisrestaurantsd.com/?reporter=` and the code). It stays on in that browser; `?reporter=off` turns it off. Only a hash of the code is in this repo.
 - **Files:** `client-reporter.js` at the repo root (vendored from `megulo25/client-reporter`, `web/dist`; rebuild it there and copy it over to update it), and three lines before `</body>` in `index.html` that set `window.ClientReporterConfig` and load the script.
